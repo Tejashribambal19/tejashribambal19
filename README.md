@@ -1,79 +1,66 @@
-# Tejashri Bambal
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</p>
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/tejashri-bambal-84725035b](https://www.linkedin.com/in/tejashri-bambal-84725035b)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>\</a>
-&#x20; \<a href="[https://github.com/Tejashribambal19](https://github.com/Tejashribambal19)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
-&#x20; \<a href="mailto\:tejashribambal\@gmail.com">\<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>\</a>
-\</p>
+# Hi, I'm Tejashri Bambal 👋
 
----
+### Artificial Intelligence & Data Science Student | Full Stack Developer
 
-## 🚀 About Me
+I build practical web applications, backend systems, and technology-driven solutions.
 
-I'm **Tejashri Bambal**, a developer and student of Artificial Intelligence and Data Science, interested in Full Stack Development, Backend Engineering, and intelligent technology solutions.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejashri-bambal-84725035b)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tejashribambal19)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejashribambal@gmail.com)
 
-I enjoy building scalable web applications, exploring AI-powered solutions, and developing data-driven systems.
-
-- 💻 Full Stack Development
-- 🤖 Artificial Intelligence & Machine Learning
-- ⚙️ Backend Development and REST APIs
-- 🗄️ Database Design and Management
-- 📊 Data Analysis and Problem Solving
+</div>
 
 ---
 
-## 🌟 Featured Projects
+## 👩‍💻 About Me
 
-### 1. QuickQ – Smart Queue Management System
+- 🎓 Student of **Artificial Intelligence and Data Science**
+- 💻 Interested in **Full Stack Development** and **Backend Engineering**
+- 🤖 Exploring **AI, Machine Learning, and data-driven applications**
+- ⚙️ Enjoy building REST APIs, database-backed applications, and useful software
+- 🌱 Continuously learning and improving through hands-on projects
 
-\<p>
-&#x20; \<a href="[https://github.com/Tejashribambal19/QuickQ](https://github.com/Tejashribambal19/QuickQ)">\<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="QuickQ Source Code"/>\</a>
-\</p>
+## 🚀 Featured Projects
+
+### 1. QuickQ — Smart Queue Management System
+
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Tejashribambal19/QuickQ)
 
 A smart queue management platform designed to simplify customer queues and improve waiting-time management.
 
-**Project Focus:**
-
+**Highlights**
 - Digital queue and token management
 - Customer and staff dashboards
 - Queue status monitoring
 - Waiting-time prediction
 - Separate admin, staff, and customer access
 
-**Technologies:** Java, Spring Boot, Thymeleaf, MySQL, Bootstrap, HTML, CSS.
+**Tech Stack:** `Java` `Spring Boot` `Thymeleaf` `MySQL` `Bootstrap` `HTML` `CSS`
 
-### 2. Personal Finance – Personal Finance Management Platform
+### 2. Personal Finance — Finance Management Platform
 
-\<p>
-&#x20; \<a href="[https://github.com/Tejashribambal19/personal-finance](https://github.com/Tejashribambal19/personal-finance)">\<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Personal Finance Source Code"/>\</a>
-&#x20; \<a href="[https://personal-finance-frontend-2e2h.onrender.com/dashboard](https://personal-finance-frontend-2e2h.onrender.com/dashboard)">\<img src="[https://img.shields.io/badge/LIVE_DEMO-00A86B?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-00A86B?style=for-the-badge\&logo=render\&logoColor=white)" alt="Personal Finance Live Demo"/>\</a>
-\</p>
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Tejashribambal19/personal-finance)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-00A86B?style=for-the-badge&logo=render&logoColor=white)](https://personal-finance-frontend-2e2h.onrender.com/dashboard)
 
-A personal finance platform designed to help users organize and monitor their financial activities through a dedicated dashboard.
+A personal finance platform that helps users organize and monitor their financial activities through a dedicated dashboard.
 
-**Project Focus:**
-
+**Highlights**
 - Personal finance dashboard
 - Income and expense management
 - Financial activity tracking
 - Financial overview and monitoring
 - Organized financial information
 
-### 3. Quota Flow – Quota Management Platform
+### 3. Quota Flow — Quota Management Platform
 
-\<p>
-&#x20; \<a href="[https://github.com/Tejashribambal19/quota-flow](https://github.com/Tejashribambal19/quota-flow)">\<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Quota Flow Source Code"/>\</a>
-&#x20; \<a href="[https://quota-flow-ui.onrender.com/](https://quota-flow-ui.onrender.com/)">\<img src="[https://img.shields.io/badge/LIVE_DEMO-00A86B?style=for-the-badge&logo=render&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-00A86B?style=for-the-badge\&logo=render\&logoColor=white)" alt="Quota Flow Live Demo"/>\</a>
-\</p>
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Tejashribambal19/quota-flow)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-00A86B?style=for-the-badge&logo=render&logoColor=white)](https://quota-flow-ui.onrender.com/)
 
-A web-based platform designed to provide a centralized interface for quota-related management and workflows.
+A web-based platform that provides a centralized interface for quota-related management and workflows.
 
-**Project Focus:**
-
+**Highlights**
 - Quota management interface
 - Centralized quota-related operations
 - User-friendly dashboard
@@ -81,94 +68,84 @@ A web-based platform designed to provide a centralized interface for quota-relat
 
 ---
 
-## 🛠️ Technical Skills
+## 🧰 Technical Skills
 
 ### Programming Languages
-
-\<p>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java"/>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" alt="C++"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/> \</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5"/>
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"/>
-&#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS"/>
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React"/>
-&#x20; \<img src="[https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge\&logo=framer\&logoColor=white)" alt="Framer Motion"/>
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 
 ### Backend Development
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/>
-&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" alt="Express.js"/>
-&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)" alt="REST APIs"/>
-&#x20; \<img src="[https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" alt="JWT Authentication"/>
-\</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT_Authentication-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
 ### Databases
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB"/>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"/>
-\</p>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### AI & Data Science
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)" alt="Machine Learning"/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
-&#x20; \<img src="[https://img.shields.io/badge/Data_Analysis-217346?style=for-the-badge](https://img.shields.io/badge/Data_Analysis-217346?style=for-the-badge)" alt="Data Analysis"/>
-\</p>
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=flat-square)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-217346?style=flat-square)
 
 ### Tools & Platforms
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux"/>
-&#x20; \<img src="[https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge\&logo=windows\&logoColor=white)" alt="Windows"/>
-&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" alt="Postman"/>
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tejashribambal19&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tejashribambal19\&theme=github_dark)" alt="GitHub Profile Summary"/>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Tejashribambal19&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=Tejashribambal19\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub Stats"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Tejashribambal19&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Tejashribambal19\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages"/>
-\</p>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tejashribambal19&theme=github_dark" alt="GitHub profile summary" />
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=Tejashribambal19&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=Tejashribambal19\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tejashribambal19&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tejashribambal19&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
 
----
+<img width="70%" src="https://streak-stats.demolab.com?user=Tejashribambal19&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
 
 ## 📈 Contribution Activity
 
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tejashribambal19&theme=github-compact" alt="Contribution Graph"/>
-</p>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tejashribambal19&theme=github-compact" alt="GitHub contribution graph" />
+
+</div>
+
 ---
 
-## 🌐 Let's Connect
+## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/tejashri-bambal-84725035b](https://www.linkedin.com/in/tejashri-bambal-84725035b)">\<img src="[https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>\</a>
-&#x20; \<a href="[https://github.com/Tejashribambal19](https://github.com/Tejashribambal19)">\<img src="[https://img.shields.io/badge/Visit_GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Visit_GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
-&#x20; \<a href="mailto\:tejashribambal\@gmail.com">\<img src="[https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>\</a>
-\</p>
+I'm always interested in learning, collaborating, and building useful projects.
 
-\<p align="center">\<b>Thanks for visiting my profile! ⭐\</b>\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Tejashribambal19&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=Tejashribambal19\&label=Profile%20Views\&color=blue\&style=flat)" alt="Profile Views"/>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejashri-bambal-84725035b)
+[![GitHub](https://img.shields.io/badge/GitHub-Visit-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tejashribambal19)
+[![Email](https://img.shields.io/badge/Gmail-Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejashribambal@gmail.com)
+
+<br/>
+
+**Thanks for visiting my profile! ⭐**
+
+![Profile Views](https://komarev.com/ghpvc/?username=Tejashribambal19&label=Profile%20Views&color=blue&style=flat)
+
+</div>
