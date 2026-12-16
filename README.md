@@ -123,11 +123,8 @@ A web-based platform that provides a centralized interface for quota-related man
 </div>
 
 ## 📈 Contribution Activity
-
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tejashribambal19&theme=github-compact" alt="GitHub contribution graph" />
-
+  <img width="100%" src="https://gitshine.com/graph?username=Tejashribambal19&theme=github-compact" alt="GitHub contribution graph" />
 </div>
 
 ---
