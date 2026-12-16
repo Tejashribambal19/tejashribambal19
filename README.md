@@ -1,9 +1,9 @@
 # Tejashri Bambal
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+%26+Data+Science+Enthusiast;Building+Scalable+Intelligent+Systems](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=24\&pause=1000\&color=FFFFFF\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer;AI+%26+Data+Science+Enthusiast;Building+Scalable+Intelligent+Systems)" alt="Typing SVG"/>
-\</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 \<p align="center">
 &#x20; \<a href="[https://www.linkedin.com/in/tejashri-bambal-84725035b](https://www.linkedin.com/in/tejashri-bambal-84725035b)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>\</a>
 &#x20; \<a href="[https://github.com/Tejashribambal19](https://github.com/Tejashribambal19)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
@@ -153,10 +153,10 @@ A web-based platform designed to provide a centralized interface for quota-relat
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Tejashribambal19&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Tejashribambal19\&theme=github-compact\&hide_border=true)" alt="GitHub Contribution Activity Graph"/>
-\</p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tejashribambal19&theme=github-compact" alt="Contribution Graph"/>
+</p>
 ---
 
 ## 🌐 Let's Connect
